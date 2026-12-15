@@ -1,0 +1,4 @@
+.facts { position: absolute; left: var(--side-l); right: var(--side-r); bottom: 3.6cqw; display: flex; justify-content: space-between; gap: 2cqw; }
+.facts li { display: flex; flex-direction: column; color: rgba(215, 210, 245, .75); font-size: clamp(12px, 1.15cqw, 16px); }
+.facts strong { font: 400 clamp(26px, 2.8cqw, 40px)/1 var(--font-display); color: #fff; margin-bottom: 4px; }
+@media (max-width: 900px) { .facts { position: static; padding: 4px 20px 28px; flex-wrap: wrap; gap: 18px 28px; } .facts strong { font-size: 30px; } }

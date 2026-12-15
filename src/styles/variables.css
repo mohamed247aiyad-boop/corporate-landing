@@ -1,0 +1,18 @@
+:root {
+  --ink: #0a0614;
+  --ink-soft: #1a1030;
+  --pill-bg: #07051a;
+  --pill-border: rgba(190, 160, 255, .5);
+  --glow: 160, 120, 255;
+  --cursor: #9b5cf6;
+  --tag: #a46cf0;
+  --logo-muted: rgba(190, 186, 235, .6);
+  --font-display: 'Outfit', system-ui, sans-serif;
+  --font-ui: 'Inter', system-ui, sans-serif;
+  --frame: clamp(12px, 5.65vw, 85px);
+  --radius: clamp(28px, 3.2vw, 48px);
+  --side-l: 5.85cqw;
+  --side-r: 7.3cqw;
+  --ease: .2s ease;
+}
+:root { --black: #000; --blue-icon: #6a9bd2; --orange: #eda24b; --text-muted: #c9cdd3; --pad: clamp(20px, 4vw, 60px); }

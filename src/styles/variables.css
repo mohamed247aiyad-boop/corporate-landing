@@ -1,18 +1,22 @@
 :root {
-  --ink: #0a0614;
-  --ink-soft: #1a1030;
+  --ink: #f6f3ff;
+  --ink-soft: #ece8fb;
+  --navy: #05031a;
+  --panel: #0f0c24;
+  --border: rgba(255, 255, 255, .1);
+  --muted: #a9a3d0;
+  --lead: #d8d2f2;
+  --chip: #2d2557;
+  --lav: #cbbdf5;
   --pill-bg: #07051a;
-  --pill-border: rgba(190, 160, 255, .5);
-  --glow: 160, 120, 255;
-  --cursor: #9b5cf6;
-  --tag: #a46cf0;
-  --logo-muted: rgba(190, 186, 235, .6);
-  --font-display: 'Outfit', system-ui, sans-serif;
+  --pill-border: rgba(170, 145, 255, .55);
+  --glow: 140, 105, 255;
+  --font-display: 'Inter', system-ui, sans-serif;
   --font-ui: 'Inter', system-ui, sans-serif;
-  --frame: clamp(12px, 5.65vw, 85px);
-  --radius: clamp(28px, 3.2vw, 48px);
-  --side-l: 5.85cqw;
-  --side-r: 7.3cqw;
+  --frame: clamp(12px, 5.07vw, 96px);
+  --radius: clamp(28px, 3.05vw, 48px);
+  --side-l: 4.7cqw;
+  --side-r: 4.7cqw;
+  --pad: clamp(20px, 4.2vw, 64px);
   --ease: .2s ease;
 }
-:root { --black: #000; --blue-icon: #6a9bd2; --orange: #eda24b; --text-muted: #c9cdd3; --pad: clamp(20px, 4vw, 60px); }

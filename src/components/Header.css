@@ -29,3 +29,7 @@
 .header__logo { gap: .7em; }
 .header__logo img { height: clamp(26px, 2.7cqw, 40px); width: auto; }
 @media (max-width: 900px) { .header__logo img { height: 28px; } }
+.logo__text { display: flex; flex-direction: column; line-height: 1.15; }
+.logo__text b { font-weight: 600; font-size: 1.2em; } .logo__text small { margin-top: 3px; font: 400 clamp(10px, .95cqw, 12px) var(--font-ui); opacity: .85; }
+.header__logo img { filter: brightness(0) invert(1); }
+@media (min-width: 901px) { .header { height: 8.4cqw; } .header__nav { margin-left: 2.2cqw; } .header__nav ul { gap: 2.4cqw; } }
